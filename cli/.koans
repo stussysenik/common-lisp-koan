@@ -1,0 +1,8 @@
+# Koan files loaded in order — each builds on the previous
+asserts.lisp
+sexp-duality.lisp
+keywords-data.lisp
+tree-syntax.lisp
+relational-modeling.lisp
+macros-codegen.lisp
+immutability.lisp

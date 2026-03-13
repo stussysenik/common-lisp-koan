@@ -1,0 +1,32 @@
+{
+  "name": "common-lisp-koan",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Interactive Common Lisp learning platform — data is code, code is data",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "content"
+  ],
+  "scripts": {
+    "dev:server": "bun run --filter @lisp-koans/server dev",
+    "dev:web": "bun run --filter @lisp-koans/web dev",
+    "dev": "bun run dev:server & bun run dev:web",
+    "build": "bun run --filter '*' build",
+    "test": "bun test",
+    "test:challenges": "bun test content/",
+    "lint": "bun run --filter '*' lint",
+    "prepare": "husky",
+    "commitlint": "commitlint --edit"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/github": "^12.0.6",
+    "husky": "^9.1.7",
+    "semantic-release": "^25.0.3",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,76 @@
+/*
+ * Custom CSS overrides for the Common Lisp Koans documentation.
+ *
+ * Starlight uses CSS custom properties throughout, so we override them
+ * here to give the dark theme a warm, lispy feel. The color palette is
+ * inspired by classic terminal green and parentheses gold.
+ */
+
+/* --------------------------------------------------------------------------
+ * Dark theme palette
+ * ----------------------------------------------------------------------- */
+:root[data-theme="dark"] {
+  /* Background: deep charcoal with a subtle blue tint */
+  --sl-color-bg: #0f1219;
+  --sl-color-bg-nav: #141821;
+  --sl-color-bg-sidebar: #141821;
+
+  /* Accent: a warm gold reminiscent of Lisp parentheses */
+  --sl-color-accent-low: #2a2211;
+  --sl-color-accent: #d4a843;
+  --sl-color-accent-high: #f5e6b8;
+
+  /* Text: high-contrast cream for readability */
+  --sl-color-text: #e2dfd8;
+  --sl-color-text-accent: #d4a843;
+
+  /* Hairlines and borders */
+  --sl-color-hairline-shade: #252a36;
+  --sl-color-hairline-light: #1e2330;
+}
+
+/* --------------------------------------------------------------------------
+ * Light theme palette (keep legible defaults, tint slightly warm)
+ * ----------------------------------------------------------------------- */
+:root[data-theme="light"] {
+  --sl-color-accent-low: #f9f3e3;
+  --sl-color-accent: #9e7c1f;
+  --sl-color-accent-high: #5c4a12;
+}
+
+/* --------------------------------------------------------------------------
+ * Code block styling
+ * ----------------------------------------------------------------------- */
+:root[data-theme="dark"] .expressive-code {
+  --ec-codeBg: #1a1f2e;
+  --ec-codeBrdCol: #252a36;
+}
+
+/* Give Lisp code blocks a slightly larger font for readability of parens */
+pre > code {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* --------------------------------------------------------------------------
+ * Sidebar tweaks
+ * ----------------------------------------------------------------------- */
+nav.sidebar .top-level > li > details > summary,
+nav.sidebar .top-level > li > a {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+/* --------------------------------------------------------------------------
+ * Hero section styling for the landing page
+ * ----------------------------------------------------------------------- */
+.hero {
+  padding-block: 3rem;
+}
+
+.hero .tagline {
+  font-size: 1.15rem;
+  max-width: 42ch;
+}

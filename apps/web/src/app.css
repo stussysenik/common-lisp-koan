@@ -1,0 +1,74 @@
+/* ─── Common Lisp Koans — Global Styles ─── */
+:root {
+  --bg-primary: #1a1b26;
+  --bg-secondary: #24283b;
+  --bg-tertiary: #292e42;
+  --text-primary: #c0caf5;
+  --text-secondary: #a9b1d6;
+  --text-muted: #565f89;
+  --accent-green: #9ece6a;
+  --accent-blue: #7aa2f7;
+  --accent-purple: #bb9af7;
+  --accent-orange: #ff9e64;
+  --accent-red: #f7768e;
+  --accent-cyan: #7dcfff;
+  --border: #3b4261;
+  --radius: 8px;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+code, pre { font-family: var(--font-mono); }
+
+a { color: var(--accent-blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+/* Layout utilities */
+.container { max-width: 1400px; margin: 0 auto; padding: 0 1.5rem; }
+.panel {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.badge--beginner { background: #9ece6a33; color: var(--accent-green); }
+.badge--elementary { background: #7aa2f733; color: var(--accent-blue); }
+.badge--intermediate { background: #ff9e6433; color: var(--accent-orange); }
+.badge--advanced { background: #bb9af733; color: var(--accent-purple); }
+
+/* Button */
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.5rem 1rem; border: none; border-radius: var(--radius);
+  font-size: 0.875rem; font-weight: 600; cursor: pointer;
+  transition: all 0.15s ease;
+}
+.btn--primary { background: var(--accent-blue); color: var(--bg-primary); }
+.btn--primary:hover { background: #89b4fa; }
+.btn--success { background: var(--accent-green); color: var(--bg-primary); }
+.btn--ghost { background: transparent; color: var(--text-secondary); border: 1px solid var(--border); }
+.btn--ghost:hover { background: var(--bg-tertiary); }

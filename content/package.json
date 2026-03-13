@@ -1,0 +1,12 @@
+{
+  "name": "@lisp-koans/content",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./challenges": "./challenges/index.ts",
+    "./environments": "./environments/index.ts",
+    "./mock-data": "./mock-data/index.ts",
+    "./*": "./*/index.ts"
+  }
+}

@@ -1,0 +1,9 @@
+# ─── Bun Configuration ──────────────────────────────────────────────────────
+# Bun is a fast JavaScript runtime. This file configures it for the monorepo.
+# ────────────────────────────────────────────────────────────────────────────
+
+[install]
+peer = false
+
+[test]
+preload = []

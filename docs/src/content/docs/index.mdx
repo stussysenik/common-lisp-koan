@@ -1,0 +1,80 @@
+---
+title: Common Lisp Koans
+description: Learn Lisp through meditation — an interactive platform where data is code and code is data.
+template: splash
+hero:
+  title: Learn Lisp through Meditation
+  tagline: >
+    An interactive platform that teaches Common Lisp through koans — small
+    puzzles that reveal deep truths about the language. Data is code, code is
+    data, and everything is a list.
+  actions:
+    - text: Get Started
+      link: /getting-started/prerequisites/
+      icon: right-arrow
+      variant: primary
+    - text: View on GitHub
+      link: https://github.com/s3nik/common-lisp-koan
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+
+## Three Principles
+
+<CardGrid stagger>
+  <Card title="Data is Code" icon="document">
+    In Lisp, the syntax for data and the syntax for code are **the same thing**.
+    The expression `(+ 2 3)` is simultaneously a list of three elements and an
+    instruction to add two numbers. This property — **homoiconicity** — is
+    what makes Lisp uniquely powerful.
+  </Card>
+
+  <Card title="Trees All the Way Down" icon="random">
+    Every Lisp expression is a tree built from cons cells. Understanding this
+    tree structure unlocks relational modeling, pattern matching, and code
+    transformation. Lists of property lists become database tables. Nested
+    s-expressions become abstract syntax trees.
+  </Card>
+
+  <Card title="The Immutable Way" icon="approve-check">
+    Functional programming in Lisp means building new structures instead of
+    mutating old ones. Each koan teaches you to think in terms of
+    transformations rather than assignments — a discipline that produces
+    correct, composable, and testable code.
+  </Card>
+</CardGrid>
+
+---
+
+## How It Works
+
+Each koan presents a small piece of Lisp code with **blanks** (`____`) that you
+must fill in. The platform evaluates your code using **SBCL** (Steel Bank
+Common Lisp) and checks whether your answer is correct.
+
+```lisp
+;;; Fill in the blank so the expression evaluates to 5.
+(+ 2 ____)  ; => 5
+```
+
+Koans are organized into **six categories** that build on each other — from
+basic s-expressions to macros and immutable data patterns. Work through them in
+order, or jump to the topic that interests you.
+
+## Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/s3nik/common-lisp-koan.git
+cd common-lisp-koan
+
+# Install dependencies
+bun install
+
+# Start the development server
+bun run dev
+```
+
+Then open your browser to `http://localhost:3000` and begin meditating.

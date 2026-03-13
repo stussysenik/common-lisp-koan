@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@lisp-koans/shared": ["../../packages/shared/src"]
+    }
+  },
+  "include": ["src"]
+}
