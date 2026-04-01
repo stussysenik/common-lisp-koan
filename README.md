@@ -15,6 +15,9 @@
 
 ## Quick Start
 
+![Demo](demo.gif)
+
+
 ```bash
 # install dependencies
 bun install
